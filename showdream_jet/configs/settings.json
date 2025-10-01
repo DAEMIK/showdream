@@ -1,0 +1,5 @@
+{
+  "_comment": "rpi 버튼 모듈 통신 정보",
+  "LISTEN_IP": "192.168.137.217",
+  "LISTEN_PORT": 5005
+}

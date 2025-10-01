@@ -1,0 +1,16 @@
+Requirement already satisfied: numpy<2 in /home/b104/showdream/.venv/lib/python3.10/site-packages (1.26.1)
+Collecting numpy<2
+  Downloading numpy-1.26.4-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (62 kB)
+Collecting lapx
+  Downloading lapx-0.5.11.post1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (6.3 kB)
+Downloading numpy-1.26.4-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (14.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.2/14.2 MB 1.2 MB/s  0:00:12
+Downloading lapx-0.5.11.post1-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (1.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 2.7 MB/s  0:00:00
+Installing collected packages: numpy, lapx
+  Attempting uninstall: numpy
+    Found existing installation: numpy 1.26.1
+    Uninstalling numpy-1.26.1:
+      Successfully uninstalled numpy-1.26.1
+
+Successfully installed lapx-0.5.11.post1 numpy-1.26.4

@@ -1,0 +1,14 @@
+builtin_interfaces/Time stamp
+string  class_name
+int32   class_id
+float32 confidence
+float32 distance_m
+string  mode
+int32   bbox_x1
+int32   bbox_y1
+int32   bbox_x2
+int32   bbox_y2
+float64 fy
+float64 cy
+int32   frame_w
+int32   frame_h
